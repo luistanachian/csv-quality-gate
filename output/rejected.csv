@@ -1,0 +1,9 @@
+source_row,reason,sku,name,price,stock,status
+18,duplicate_exact, p-101 ,Ceramic mug,9.00,3,active
+19,duplicate_conflict,P-200,Reading stand,19,7,active
+20,duplicate_conflict,P-200,Reading stand,21,7,active
+21,invalid_price,P-201,Invalid amount,'-2,4,active
+22,invalid_stock,P-202,Invalid quantity,10,'-5,active
+23,invalid_name,P-203,,10,5,active
+24,invalid_status,P-204,Unknown status,10,5,pending
+25,invalid_sku,,Missing SKU,10,5,active

@@ -1,0 +1,17 @@
+sku,name,price,stock,status
+P-100,Canvas bag,18.50,12,active
+P-101,Ceramic mug,9.00,3,active
+P-102,Desk lamp,35.00,0,inactive
+P-103,Notebook,4.25,50,active
+P-104,Water bottle,12.90,19,active
+P-105,Travel case,26.00,6,active
+P-106,Cable clip,3.50,80,active
+P-107,Storage tray,14.00,13,active
+P-108,Mouse pad,8.50,24,active
+P-109,Key ring,2.50,9,active
+P-110,Wall hook,6.00,16,active
+P-111,Coaster set,10.00,5,inactive
+P-112,Pen holder,7.75,11,active
+P-113,Glass jar,9.95,20,active
+P-114,Plant pot,11.00,10,active
+P-115,Kitchen towel,5.50,30,active
